@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('navbar') %>
+  
+  <main>
+    <div class="container">
+      <div class="content">
+        <h1><%= title %></h1>
+        <p>We'd love to hear from you! Whether you have a question about our services, pricing, or anything else, our team is ready to help.</p>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem;">
+          <div>
+            <h2>Get in Touch</h2>
+            
+            <div class="contact-form">
+              <form onsubmit="event.preventDefault(); alert('Thank you for your message! We will get back to you soon.');">
+                <div class="form-group">
+                  <label for="name">Full Name *</label>
+                  <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone">
+                </div>
+                
+                <div class="form-group">
+                  <label for="subject">Subject *</label>
+                  <input type="text" id="subject" name="subject" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="message">Message *</label>
+                  <textarea id="message" name="message" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn">Send Message</button>
+              </form>
+            </div>
+          </div>
+          
+          <div>
+            <h2>Contact Information</h2>
+            
+            <div style="background: #f8f9fa; padding: 2rem; border-radius: 8px; margin-top: 2rem;">
+              <h3 style="color: #667eea; margin-bottom: 1.5rem;">Office Details</h3>
+              
+              <p style="margin-bottom: 1.5rem;">
+                <strong>Address:</strong><br>
+                123 Business Street<br>
+                Suite 100<br>
+                Tech City, TC 12345
+              </p>
+              
+              <p style="margin-bottom: 1.5rem;">
+                <strong>Phone:</strong><br>
+                +1 (555) 123-4567<br>
+                +1 (555) 765-4321
+              </p>
+              
+              <p style="margin-bottom: 1.5rem;">
+                <strong>Email:</strong><br>
+                info@mycompany.com<br>
+                support@mycompany.com
+              </p>
+              
+              <p>
+                <strong>Working Hours:</strong><br>
+                Monday - Friday<br>
+                9:00 AM - 5:00 PM<br>
+                (Local Time)
+              </p>
+            </div>
+          </div>
+        </div>
+        
+        <div style="background: #e8f4f8; padding: 1.5rem; border-radius: 8px; margin-top: 2rem; border-left: 4px solid #667eea;">
+          <h3 style="color: #2c3e50; margin-bottom: 0.5rem;">📌 Note</h3>
+          <p>Our team is available to assist you during working hours (Monday to Friday, 9 AM to 5 PM). We will respond to your inquiries as soon as possible.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <footer>
+    <p>&copy; 2024 MyCompany. All rights reserved. | Working Hours: Monday - Friday, 9 AM - 5 PM</p>
+  </footer>
+</body>
+</html>
